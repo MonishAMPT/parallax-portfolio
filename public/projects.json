@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "title": "NeuroVision Health",
+    "category": "Deep Learning",
+    "tags": ["CNN", "VGG19", "ResNet50", "Python"],
+    "description": "Disease detection system using convolutional neural networks. Achieved 97.3% accuracy on retinal scan classification using fine-tuned VGG19 and ResNet50 architectures with transfer learning.",
+    "image": "🧠",
+    "year": 2025,
+    "link": "#"
+  },
+  {
+    "id": 2,
+    "title": "PoseForge GAN",
+    "category": "Deep Learning",
+    "tags": ["GAN", "Pose Detection", "PyTorch"],
+    "description": "Generative Adversarial Network for human pose detection and transformation. Synthesizes realistic pose variations from single reference images for augmented training datasets.",
+    "image": "🤸",
+    "year": 2025,
+    "link": "#"
+  },
+  {
+    "id": 3,
+    "title": "MarketPulse Predictor",
+    "category": "Machine Learning",
+    "tags": ["Forecasting", "Pandas", "NumPy", "Scikit-learn"],
+    "description": "Time-series price prediction model for commodity markets. Uses ensemble methods combining LSTM with gradient boosting for multi-horizon forecasting with confidence intervals.",
+    "image": "📈",
+    "year": 2024,
+    "link": "#"
+  },
+  {
+    "id": 4,
+    "title": "MedClassify",
+    "category": "Machine Learning",
+    "tags": ["Classification", "Feature Extraction", "Python"],
+    "description": "Medical symptom classification pipeline using advanced feature extraction techniques. Pre-processes clinical text data and classifies diseases across 15 categories with 94% F1 score.",
+    "image": "🏥",
+    "year": 2024,
+    "link": "#"
+  },
+  {
+    "id": 5,
+    "title": "SentinelBot NLP",
+    "category": "NLP",
+    "tags": ["BERT", "RoBERTa", "Text Classification"],
+    "description": "Multilingual content moderation system using fine-tuned m-BERT and RoBERTa variants. Handles text classification, tokenisation, and lemmatisation across 8 languages.",
+    "image": "🛡️",
+    "year": 2024,
+    "link": "#"
+  },
+  {
+    "id": 6,
+    "title": "AgentFlow Studio",
+    "category": "Generative AI",
+    "tags": ["Agentic AI", "Prompt Engineering", "Orchestration"],
+    "description": "Visual workflow builder for orchestrating LLM agent pipelines. Features prompt optimization, model routing, and cost-aware execution with real-time observability dashboards.",
+    "image": "🤖",
+    "year": 2025,
+    "link": "#"
+  },
+  {
+    "id": 7,
+    "title": "ReactCart Pro",
+    "category": "Frontend",
+    "tags": ["React", "TypeScript", "Redux"],
+    "description": "Full-featured e-commerce storefront built with React and TypeScript. Includes cart management, product filtering, wishlist, and Stripe payment integration with SSR support.",
+    "image": "🛒",
+    "year": 2024,
+    "link": "#"
+  },
+  {
+    "id": 8,
+    "title": "AngularDash CRM",
+    "category": "Frontend",
+    "tags": ["Angular", "RxJS", "NgRx"],
+    "description": "Customer relationship management dashboard built in Angular. Features real-time data streams with RxJS, state management via NgRx, and dynamic chart visualizations.",
+    "image": "📊",
+    "year": 2023,
+    "link": "#"
+  },
+  {
+    "id": 9,
+    "title": "DjangoForge CMS",
+    "category": "Frontend",
+    "tags": ["Django", "Python", "PostgreSQL"],
+    "description": "Content management system with role-based access control built on Django. Includes WYSIWYG editor, media management, SEO tools, and REST API for headless operation.",
+    "image": "📝",
+    "year": 2023,
+    "link": "#"
+  },
+  {
+    "id": 10,
+    "title": "FitTrack Mobile",
+    "category": "Frontend",
+    "tags": ["Flutter", "Dart", "Firebase"],
+    "description": "Cross-platform fitness tracking app built with Flutter. Features workout logging, progress charts, social challenges, and Google Play Store published with 4.5★ rating.",
+    "image": "💪",
+    "year": 2024,
+    "link": "#"
+  },
+  {
+    "id": 11,
+    "title": "NodeForge API Gateway",
+    "category": "Backend",
+    "tags": ["Node.js", "Express", "Redis"],
+    "description": "Microservice API gateway with rate limiting, JWT auth, request aggregation, and circuit breaker patterns. Handles 10K+ req/s with Redis-backed session management.",
+    "image": "⚡",
+    "year": 2024,
+    "link": "#"
+  },
+  {
+    "id": 12,
+    "title": "FastAPI DataHub",
+    "category": "Backend",
+    "tags": ["FastAPI", "Python", "MongoDB"],
+    "description": "High-performance data ingestion API built with FastAPI and async MongoDB. Features automatic OpenAPI docs, WebSocket streams, and ORM with Beanie for document modeling.",
+    "image": "🚀",
+    "year": 2025,
+    "link": "#"
+  },
+  {
+    "id": 13,
+    "title": "CloudDeploy Orchestrator",
+    "category": "Cloud & DevOps",
+    "tags": ["AWS", "Docker", "Kubernetes", "Nginx"],
+    "description": "Multi-cloud deployment orchestrator supporting AWS EC2, Azure AppService, and GCP VMs. Automates Docker builds, Kubernetes scaling, Nginx load balancing, and SSL provisioning.",
+    "image": "☁️",
+    "year": 2025,
+    "link": "#"
+  },
+  {
+    "id": 14,
+    "title": "InfraGuard Monitor",
+    "category": "Cloud & DevOps",
+    "tags": ["Azure", "GCP", "Apache", "S3"],
+    "description": "Infrastructure monitoring and alerting platform. Tracks server health across AWS, Azure, and GCP with custom dashboards, anomaly detection, and automated incident response.",
+    "image": "🔒",
+    "year": 2024,
+    "link": "#"
+  }
+]
